@@ -4,4 +4,5 @@ export const TOOLS = [
   { path: "/fits", label: "C5 Ratting Fits", description: "Fits de Marauder para C5, com e sem dread." },
   { path: "/bookmarks", label: "Krab C5 Bookmarking Guide", description: "Onde salvar o bookmark de warp-in em cada anomalia C5." },
   { path: "/systems", label: "W-Space Systems", description: "Busca de todos os J-systems: classe, efeito, statics e planetas." },
+  { path: "/appraisal", label: "Appraisal", description: "Cole uma lista de compras e veja onde sai mais barato entre Jita, Amarr, Dodixie, Rens e Hek." },
 ];

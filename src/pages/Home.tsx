@@ -1,15 +1,15 @@
 import { Link } from "react-router-dom";
-import { Bookmark, Crosshair, Globe, Orbit, Swords } from "lucide-react";
+import { Bookmark, Crosshair, Globe, Orbit, Scale, Swords } from "lucide-react";
 import { TOOLS } from "../tools";
 
-const ICONS = [Swords, Orbit, Crosshair, Bookmark, Globe];
+const ICONS = [Swords, Orbit, Crosshair, Bookmark, Globe, Scale];
 
 export default function Home() {
   return (
     <div className="tt-tool-v2 mx-auto max-w-[1100px] px-4 py-12 sm:py-20">
       <div className="mb-10 text-center">
         <h1 className="eve-title text-2xl text-slate-100 sm:text-3xl">NapsTools</h1>
-        <p className="mt-2 text-xs uppercase tracking-widest text-slate-400">Ferramentas de wormhole PvE</p>
+        <p className="mt-2 text-xs uppercase tracking-widest text-slate-400">Ferramentas de wormhole PvE e mercado</p>
       </div>
       <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
         {TOOLS.map((tool, i) => {

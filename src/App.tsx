@@ -8,6 +8,7 @@ const RollingMass = lazy(() => import("./pages/RollingMass"));
 const RoachFits = lazy(() => import("./pages/RoachFits"));
 const BookmarkGuide = lazy(() => import("./pages/BookmarkGuide"));
 const WSystems = lazy(() => import("./pages/WSystems"));
+const Appraisal = lazy(() => import("./pages/Appraisal"));
 
 
 function TopNav() {
@@ -50,6 +51,7 @@ export default function App() {
               <Route path="/fits" element={<RoachFits />} />
               <Route path="/bookmarks" element={<BookmarkGuide />} />
               <Route path="/systems" element={<WSystems />} />
+              <Route path="/appraisal" element={<Appraisal />} />
               <Route path="*" element={<Navigate to="/" replace />} />
             </Routes>
           </Suspense>
